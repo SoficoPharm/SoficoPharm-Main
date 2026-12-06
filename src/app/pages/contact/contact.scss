@@ -125,6 +125,37 @@
   .closed     { color: #aaa; }
 }
 
+// ── COMPLIANCE / DRUG-SAFETY / ANTI-BRIBERY NOTICE ─────────────────
+.compliance-notice {
+  border: 1px solid #c8a96e;
+  border-left: 4px solid #c8a96e;
+  background: #fff9f0;
+  padding: 18px 20px;
+  margin-top: 20px;
+  border-radius: 4px;
+
+  p {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.7;
+    color: #333;
+
+    & + p {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #e8ddc8;
+    }
+  }
+
+  a {
+    color: #8B4513;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover { text-decoration: underline; }
+  }
+}
+
 // ── FORM ──────────────────────────────────────────────────────────
 .form-row {
   display: grid;
